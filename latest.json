@@ -1,0 +1,20 @@
+{
+ "code": 1,
+ "version": "0.1.0",
+ "apk": "Wasm.apk",
+ "sha256": "4f577e46c992367bde231dcc3d84a1832e0cd591f1d20b5fe6c12ba24552a678",
+ "size": 15717682,
+ "releases": [
+  {
+   "code": 1,
+   "version": "0.1.0",
+   "date": "2026-12-30",
+   "ar": [
+    "أول نسخة من وسم: خريطة المطر والرادار والنماذج، وبقع الربيع أسبوع بأسبوع من نوفمبر مع أيام المطر، والروض والفياض والأودية، وودجت الطقس"
+   ],
+   "en": [
+    "First version of Wasm: the rain map, radar and models, spring patches week by week since November with the rain days, rawdhat, valleys, and the weather widget"
+   ]
+  }
+ ]
+}

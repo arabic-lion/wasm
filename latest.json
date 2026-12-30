@@ -1,0 +1,35 @@
+{
+ "code": 2,
+ "version": "0.1.1",
+ "apk": "Wasm.apk",
+ "sha256": "c5bb5683ddeac1d6e8bc738e24d53d6f70ff1168f3335638a081affced5f4f5a",
+ "size": 15779791,
+ "releases": [
+  {
+   "code": 2,
+   "version": "0.1.1",
+   "date": "2026-12-30",
+   "ar": [
+    "تصليح: بقع الربيع وألوان الروضات وصور الربيع ما كانت تنزل في 0.1.0، وإعدادات الودجت ما كانت تفتح",
+    "الشوارع والأودية والروضات والفياض وبقع الربيع وصور الربيع على الجهاز صارت مفعلة من البداية",
+    "التنزيلات الكبيرة تنتظر الواي فاي، وتقدر تسمح ببيانات الجوال من الإعدادات"
+   ],
+   "en": [
+    "Fix: spring patches, rawdhat colours and spring photos didn't load in 0.1.0, and widget settings didn't open",
+    "Streets, valleys, rawdhat, spring patches and on-device spring photos are now on from the start",
+    "Big downloads wait for Wi-Fi; you can allow mobile data in Settings"
+   ]
+  },
+  {
+   "code": 1,
+   "version": "0.1.0",
+   "date": "2026-12-30",
+   "ar": [
+    "أول نسخة من وسم: خريطة المطر والرادار والنماذج، وبقع الربيع أسبوع بأسبوع من نوفمبر مع أيام المطر، والروض والفياض والأودية، وودجت الطقس"
+   ],
+   "en": [
+    "First version of Wasm: the rain map, radar and models, spring patches week by week since November with the rain days, rawdhat, valleys, and the weather widget"
+   ]
+  }
+ ]
+}

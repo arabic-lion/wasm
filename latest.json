@@ -1,0 +1,56 @@
+{
+ "code": 3,
+ "version": "0.2.0",
+ "apk": "Wasm.apk",
+ "sha256": "71bb8fd556e1ccbad6edcee0ec0888ebc4fb26141b7e74c646cef24390992b50",
+ "size": 15823963,
+ "releases": [
+  {
+   "code": 3,
+   "version": "0.2.0",
+   "date": "2026-12-30",
+   "ar": [
+    "تنبيه المطر: إشعار لما يقرب المطر من مكانك",
+    "تنبيهات روضاتي: لما تخضر روضة محفوظة أو ينزل عليها 10 ملم",
+    "تنبيه السيول: مطر قوي على أعلى وادي قريب منك أو من أماكنك",
+    "«وين نكشت؟»: أحسن الروضات لليوم والمسافة اللي تختارها، بالخضرة والجو",
+    "«الموسم»: الأنواء النجدية والطالع والقمر، ومطر موسمك مقارنة بالسنة اللي فاتت مع صورة تنشرها",
+    "الخريطة اللي تشوفها تنحفظ على الجوال (لين 500 ميجا) وتطلع بدون شبكة"
+   ],
+   "en": [
+    "Rain alert: a notification when rain is near your place",
+    "My rawdhat alerts: when a saved rawdah turns green or gets 10 mm",
+    "Flood alert: heavy rain upstream of a valley near you or your places",
+    "“Where to camp?”: the best rawdhat for the day and distance you pick, by greenness and weather",
+    "“Season”: Najdi star seasons, the moon, and your season's rain against last year, with a shareable picture",
+    "The map you view is kept on the phone (up to 500 MB) and shows offline"
+   ]
+  },
+  {
+   "code": 2,
+   "version": "0.1.1",
+   "date": "2026-12-30",
+   "ar": [
+    "تصليح: بقع الربيع وألوان الروضات وصور الربيع ما كانت تنزل في 0.1.0، وإعدادات الودجت ما كانت تفتح",
+    "الشوارع والأودية والروضات والفياض وبقع الربيع وصور الربيع على الجهاز صارت مفعلة من البداية",
+    "التنزيلات الكبيرة تنتظر الواي فاي، وتقدر تسمح ببيانات الجوال من الإعدادات"
+   ],
+   "en": [
+    "Fix: spring patches, rawdhat colours and spring photos didn't load in 0.1.0, and widget settings didn't open",
+    "Streets, valleys, rawdhat, spring patches and on-device spring photos are now on from the start",
+    "Big downloads wait for Wi-Fi; you can allow mobile data in Settings"
+   ]
+  },
+  {
+   "code": 1,
+   "version": "0.1.0",
+   "date": "2026-12-30",
+   "ar": [
+    "أول نسخة من وسم: خريطة المطر والرادار والنماذج، وبقع الربيع أسبوع بأسبوع من نوفمبر مع أيام المطر، والروض والفياض والأودية، وودجت الطقس"
+   ],
+   "en": [
+    "First version of Wasm: the rain map, radar and models, spring patches week by week since November with the rain days, rawdhat, valleys, and the weather widget"
+   ]
+  }
+ ]
+}

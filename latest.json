@@ -1,0 +1,94 @@
+{
+ "code": 5,
+ "version": "0.3.1",
+ "apk": "Wasm.apk",
+ "sha256": "7b285aa50471ee2e7f579416197155c45436f64087f29bee0a50e87bee94cfb2",
+ "size": 15849791,
+ "releases": [
+  {
+   "code": 5,
+   "version": "0.3.1",
+   "date": "2027-01-01",
+   "ar": [
+    "بقع الربيع صارت بدرجات: كل ما زاد الربيع غمق الأخضر، من أخضر فاتح للخفيف لين أخضر غامق للكثيف",
+    "العرض الزمني لأسابيع الموسم صار بنفس الدرجات من أول الموسم",
+    "مفتاح الألوان تحت «بقع الربيع» في طبقات الخريطة"
+   ],
+   "en": [
+    "Spring patches now show how dense the spring is: light green for sparse, dark green for dense",
+    "The season timeline shows the same shades for every week since the season began",
+    "A colour key under Spring patches in the map layers"
+   ]
+  },
+  {
+   "code": 4,
+   "version": "0.3.0",
+   "date": "2026-12-30",
+   "ar": [
+    "اختيار اللغة في الإعدادات: لغة الجوال أو العربية أو الإنجليزية",
+    "الوحدات: الحرارة بالمئوي أو الفهرنهايت، والرياح بكم/س أو م/ث أو العقدة",
+    "«أماكنك»: صدّر أماكنك وروضاتك في ملف واستوردها، وتقدر تنقلها من RSSol بضغطة",
+    "قسم «الأذونات»: تشوف إذن الموقع والإشعارات، وتفتحها من مكانها",
+    "«المصادر والخصوصية»: من وين تجي البيانات، ووش يطلع من جوالك",
+    "«راسلنا» و«شارك وسم» في الإعدادات",
+    "لما تفتح مكان من RSSol أو من الودجت، الخريطة تروح له على طول"
+   ],
+   "en": [
+    "Choose the language in Settings: phone language, Arabic or English",
+    "Units: temperature in °C or °F, wind in km/h, m/s or knots",
+    "Your places: export your places and rawdhat to a file and import them, or move them from RSSol in one tap",
+    "New Permissions section: see the location and notification permissions and open them from there",
+    "Sources and privacy: where the data comes from and what leaves your phone",
+    "Contact us and Share Wasm in Settings",
+    "Opening a place from RSSol or the widget now moves the map to it"
+   ]
+  },
+  {
+   "code": 3,
+   "version": "0.2.0",
+   "date": "2026-12-30",
+   "ar": [
+    "تنبيه المطر: إشعار لما يقرب المطر من مكانك",
+    "تنبيهات روضاتي: لما تخضر روضة محفوظة أو ينزل عليها 10 ملم",
+    "تنبيه السيول: مطر قوي على أعلى وادي قريب منك أو من أماكنك",
+    "«وين نكشت؟»: أحسن الروضات لليوم والمسافة اللي تختارها، بالخضرة والجو",
+    "«الموسم»: الأنواء النجدية والطالع والقمر، ومطر موسمك مقارنة بالسنة اللي فاتت مع صورة تنشرها",
+    "الخريطة اللي تشوفها تنحفظ على الجوال (لين 500 ميجا) وتطلع بدون شبكة"
+   ],
+   "en": [
+    "Rain alert: a notification when rain is near your place",
+    "My rawdhat alerts: when a saved rawdah turns green or gets 10 mm",
+    "Flood alert: heavy rain upstream of a valley near you or your places",
+    "“Where to camp?”: the best rawdhat for the day and distance you pick, by greenness and weather",
+    "“Season”: Najdi star seasons, the moon, and your season's rain against last year, with a shareable picture",
+    "The map you view is kept on the phone (up to 500 MB) and shows offline"
+   ]
+  },
+  {
+   "code": 2,
+   "version": "0.1.1",
+   "date": "2026-12-30",
+   "ar": [
+    "تصليح: بقع الربيع وألوان الروضات وصور الربيع ما كانت تنزل في 0.1.0، وإعدادات الودجت ما كانت تفتح",
+    "الشوارع والأودية والروضات والفياض وبقع الربيع وصور الربيع على الجهاز صارت مفعلة من البداية",
+    "التنزيلات الكبيرة تنتظر الواي فاي، وتقدر تسمح ببيانات الجوال من الإعدادات"
+   ],
+   "en": [
+    "Fix: spring patches, rawdhat colours and spring photos didn't load in 0.1.0, and widget settings didn't open",
+    "Streets, valleys, rawdhat, spring patches and on-device spring photos are now on from the start",
+    "Big downloads wait for Wi-Fi; you can allow mobile data in Settings"
+   ]
+  },
+  {
+   "code": 1,
+   "version": "0.1.0",
+   "date": "2026-12-30",
+   "ar": [
+    "أول نسخة من وسم: خريطة المطر والرادار والنماذج، وبقع الربيع أسبوع بأسبوع من نوفمبر مع أيام المطر، والروض والفياض والأودية، وودجت الطقس"
+   ],
+   "en": [
+    "First version of Wasm: the rain map, radar and models, spring patches week by week since November with the rain days, rawdhat, valleys, and the weather widget"
+   ]
+  }
+ ]
+}
